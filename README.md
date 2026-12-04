@@ -10,11 +10,11 @@ This project involves the design and simulation of a 4-bit binary adder using fo
 
 This Mini Project is submitted by -
 
-1. Antara Maity (276000125068)
+1. Antara Maity (27600125068)
 
-2. Subhankar Mondal (276000125069)
+2. Subhankar Mondal (27600125069)
 
-3. Surya Dey (276000125070)
+3. Surya Dey (27600125070)
 
 4. Sk Nishan (27600125071)
 
